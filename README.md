@@ -74,7 +74,7 @@ Heart-Disease-Prediction/
 
 ### Step 1: Clone the Repository
 
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/abuxdayo42/Heart-Disease-Prediction
 
 ### Step 2: Move into the Project Directory
 
